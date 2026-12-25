@@ -29,7 +29,3 @@ A larger resistor gives less current, so the LED is dimmer.
 ## What I learned
 - to measure the current and resistance
 - effect on brightness of the LED due to resistor
-
-## Photo and video
-![Circuit](photo.jpg)
-![LEDs on](led-on.jpg)
